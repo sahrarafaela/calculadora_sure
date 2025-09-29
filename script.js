@@ -19,7 +19,7 @@
 
       let retorno, lucro, roi, gastoTotal;
 
-      // Caso 1: valor total informado
+
       if (!isNaN(total) && total > 0) {
         let inv1 = total * (1 / odd1) / ((1 / odd1) + (1 / odd2));
         let inv2 = total - inv1;
@@ -39,7 +39,6 @@
         return;
       }
 
-      // Caso 2: valor 1 informado
       if (!isNaN(valor1) && valor1 > 0 && (isNaN(valor2) || valor2 <= 0)) {
         valor2 = (valor1 * odd1) / odd2;
         gastoTotal = valor1 + valor2;
@@ -57,7 +56,7 @@
         return;
       }
 
-      // Caso 3: valor 2 informado
+ 
       if (!isNaN(valor2) && valor2 > 0 && (isNaN(valor1) || valor1 <= 0)) {
         valor1 = (valor2 * odd2) / odd1;
         gastoTotal = valor1 + valor2;
@@ -78,7 +77,7 @@
       resultadoEl.innerHTML = `<span style="color:yellow">Informe o valor total ou o valor de uma das casas.</span>`;
     }
 
-    // Quando digitar em "total", limpa casas
+
     totalEl.addEventListener("input", () => {
       if (totalEl.value) {
         valor1El.value = "";
@@ -87,7 +86,7 @@
       calcular();
     });
 
-    // Quando digitar em casa 1 ou 2, limpa total
+
     valor1El.addEventListener("input", () => {
       if (valor1El.value) totalEl.value = "";
       calcular();
@@ -98,9 +97,9 @@
       calcular();
     });
 
-    // Odds sempre recalculam
+
     [odd1El, odd2El].forEach(el => {
       el.addEventListener("input", calcular);
     });
 
-    calcular(); // inicial
+    calcular(); 
