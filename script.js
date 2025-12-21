@@ -25,7 +25,7 @@ function addListeners() {
   document.querySelectorAll("input").forEach(el => {
     el.addEventListener("input", () => {
 
- 
+
       if (el.classList.contains("valor")) {
         totalEl.value = "";
       }
@@ -90,5 +90,5 @@ qtdEl.addEventListener("change", () => {
   renderCasas();
 });
 
-
+// Inicial
 renderCasas();
