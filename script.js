@@ -90,5 +90,5 @@ qtdEl.addEventListener("change", () => {
   renderCasas();
 });
 
-// Inicial
+
 renderCasas();
